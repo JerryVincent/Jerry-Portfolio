@@ -42,6 +42,11 @@ function Projects() {
                             Live App →
                         </a>
                     )}
+                    {project.apiLink && (
+                        <a href={project.apiLink} target='_blank' rel='noopener noreferrer' className='text-sm text-stone-400 underline hover:text-stone-200 transition-colors'>
+                            API →
+                        </a>
+                    )}
                     </div>
                     </motion.div>
                 </div>
