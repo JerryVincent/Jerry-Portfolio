@@ -30,7 +30,7 @@ function Hero() {
         <div className='flex flex-wrap lg:flex-row-reverse'>
             <div className='w-full lg:w-1/2'>
                 <div className='flex justify-center lg:p-8'>
-                    <motion.img src={profilepic} alt="Jerry Image" className='w-96 h-96 shadow-2xl hover:grayscale-0  transition-all duration-500 ease-in-out transform rounded-full'
+                    <motion.img src={profilepic} alt="Jerry Image" className='w-96 h-96 object-cover shadow-2xl hover:grayscale-0  transition-all duration-500 ease-in-out transform rounded-full'
                     initial={{x:100,opacity:0}}
                     animate={{x:0,opacity:1}}
                     />
